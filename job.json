@@ -1,0 +1,1 @@
+{"cmd": "python3 pf_render.py productions/toldot13_v3/film_t3/film_t3.html", "merge": "python3 pf_render.py --merge film_t3.mp4", "workers": 3}
