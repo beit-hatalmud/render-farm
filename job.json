@@ -1,0 +1,1 @@
+{"cmd": "MODE=stills SHOT=ex AT=2,5,7,9.5,11.4 bash run.sh", "merge": "", "workers": 1}
