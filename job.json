@@ -1,0 +1,1 @@
+{"cmd": "pip install -q opencv-python-headless pillow 2>&1 | tail -n 1; python3 engine/render.py full 15 34\u05d0 2>&1 | tail -n 30", "merge": "python3 engine/merge.py", "workers": 1}
